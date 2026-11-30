@@ -594,7 +594,7 @@ const LandingPage = () => {
                 alt="n8n"
               />
               <div>
-                <h5>n8n</h5>
+                <h2>n8n</h2>
                 <p>Production Workflows</p>
               </div>
             </div>
@@ -604,7 +604,7 @@ const LandingPage = () => {
                 alt="vapi"
               />
               <div>
-                <h5>Vapi</h5>
+                <h2>Vapi</h2>
                 <p>AI Voice Agents</p>
               </div>
             </div>
@@ -614,7 +614,7 @@ const LandingPage = () => {
                 alt="claude code"
               />
               <div>
-                <h5>Claude Code</h5>
+                <h2>Claude Code</h2>
                 <p>AI-Assisted Development</p>
               </div>
             </div>
@@ -624,7 +624,7 @@ const LandingPage = () => {
                 alt="react"
               />
               <div>
-                <h5>React.js</h5>
+                <h2>React.js</h2>
                 <p>Full-Stack Platforms</p>
               </div>
             </div>
@@ -639,7 +639,7 @@ const LandingPage = () => {
                 alt="supabase"
               />
               <div>
-                <h5>Supabase</h5>
+                <h2>Supabase</h2>
                 <p>Database & Auth</p>
               </div>
             </div>
@@ -649,7 +649,7 @@ const LandingPage = () => {
                 alt="airtable"
               />
               <div>
-                <h5>Airtable</h5>
+                <h2>Airtable</h2>
                 <p>Data Management</p>
               </div>
             </div>
@@ -659,7 +659,7 @@ const LandingPage = () => {
                 alt="node.js"
               />
               <div>
-                <h5>Node.js</h5>
+                <h2>Node.js</h2>
                 <p>Backend &amp; APIs</p>
               </div>
             </div>
@@ -669,7 +669,7 @@ const LandingPage = () => {
                 alt="webhooks"
               />
               <div>
-                <h5>Webhooks</h5>
+                <h2>Webhooks</h2>
                 <p>REST APIs &amp; Webhooks</p>
               </div>
             </div>

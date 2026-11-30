@@ -397,7 +397,7 @@
 }
 
 .bout {
-  background-color: var(--Accent-Sky-Blue);
+  background-color: #0277bd;
   color: var(--Primary-Text);
   font-weight: 700;
   font-size: 14px;
@@ -782,7 +782,8 @@
   max-width: 1180px;
 }
 
-.pro-skills h5 {
+.pro-skills h2 {
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--Primary-Text);
   margin-bottom: 5px;
@@ -1059,7 +1060,7 @@
 }
 
 .morepro {
-  background-color: var(--Accent-Sky-Blue);
+  background-color: #0277bd;
   color: var(--Primary-Text);
   font-weight: 700;
   font-size: 16px;
@@ -1285,7 +1286,7 @@
 }
 
 .sendfill {
-  background-color: var(--Accent-Sky-Blue);
+  background-color: #0277bd;
   color: var(--Primary-Text);
   font-weight: 700;
   font-size: 16px;
@@ -1514,7 +1515,7 @@
 }
 
 .feat-loom {
-  background-color: var(--Accent-Sky-Blue);
+  background-color: #0277bd;
 }
 
 /* .n8nn tag colour used inside feat-tags */
