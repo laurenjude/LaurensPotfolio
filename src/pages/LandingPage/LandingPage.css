@@ -1538,3 +1538,21 @@
   color: var(--Accent-Sky-Blue);
   margin-bottom: -6px;
 }
+
+/* Phones and small tablets: hide the floating decorative shapes so they
+   never sit on top of text. Desktop keeps them. */
+@media (max-width: 767px) {
+  .ball,
+  .illu2,
+  .dot3,
+  .ex4,
+  .arrowdd,
+  .dotgrey,
+  .dotver,
+  .illu3,
+  .cross1,
+  .leftfill,
+  .rightfill {
+    display: none !important;
+  }
+}
