@@ -45,7 +45,7 @@ const Footer = () => {
             onClick={handleClickLogo}>
             <img
               src={mylolo}
-              alt="perlogo"
+              alt="Lauren Jude logo"
             />
           </Link>
           <div className="footnav">
@@ -82,7 +82,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="footcopy">
-          <p>&copy; 2026 Lauren, Jude. All rights reserved.</p>
+          <p>&copy; 2026 Lauren Jude. All rights reserved.</p>
           <p>Terms of Use</p>
           <p>Privacy Policy</p>
         </div>
