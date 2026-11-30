@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laurens-potfolio.vercel.app/sitemap.xml

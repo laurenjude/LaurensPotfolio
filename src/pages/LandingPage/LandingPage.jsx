@@ -315,9 +315,9 @@ const LandingPage = () => {
               width={200}
             />
           </div>
-          <p className="name-big">I'm Lauren, Jude</p>
+          <h1 className="name-big">I'm Lauren Jude</h1>
           <p className="based">
-            Founder at,{" "}
+            Founder of{" "}
             <a
               className="apa-link"
               href="https://automationprimeafrica.com"
@@ -326,7 +326,7 @@ const LandingPage = () => {
               Automation Prime Africa
             </a>
             . I build complete automation platforms for businesses across
-            healthcare, legal, hospitality, interpreting, and education. From
+            healthcare, legal, hospitality, language services and education. From
             branded dashboards to workflow automation and AI voice agents, I
             deliver systems that replace manual operations entirely.
           </p>
@@ -335,7 +335,7 @@ const LandingPage = () => {
           <img
             className="mebkone"
             src={mebkone}
-            alt=""
+            alt="Lauren Jude"
           />
         </div>
 
@@ -345,7 +345,7 @@ const LandingPage = () => {
           <img
             className="meone"
             src={meone}
-            alt=""
+            alt="Lauren Jude, AI automation engineer in Lagos"
           />
           <img
             className="rotating-img"
@@ -367,7 +367,7 @@ const LandingPage = () => {
           <a
             href={`${emailAddress}`}
             target="_blank"
-            rel="noopener noref">
+            rel="noopener noreferrer">
             <img
               src={mail}
               alt="mail"
@@ -386,7 +386,7 @@ const LandingPage = () => {
           <a
             href={githubProfileUrl}
             target="_blank"
-            rel="thcgv tdhgcvn">
+            rel="noopener noreferrer">
             <img
               src={github}
               alt="github"
@@ -410,7 +410,7 @@ const LandingPage = () => {
           data-sr="enter bottom 100px over 1s">
           <img
             src={mecoding}
-            alt=""
+            alt="Lauren Jude, founder of Automation Prime Africa"
             className="reveal-from-top"
             data-sr="enter top 100px over 1s"
           />
@@ -427,7 +427,7 @@ const LandingPage = () => {
                 thinking about the technology underneath.{" "}
               </span>
               I have delivered systems across healthcare, legal, hospitality,
-              interpreting, and education, including a school financial
+              language services and education, including a school financial
               transparency platform built on Supabase with role-based access and
               two-person approval workflows. Founder and Technical Lead at{" "}
               <a
@@ -445,12 +445,12 @@ const LandingPage = () => {
               className="aboutnum reveal-from-bottom"
               data-sr="enter bottom 100px over 1s">
               <div className="abnum1">
-                <p className="plusnum">1+</p>
-                <p className="texnum">Years of Experience</p>
+                <p className="plusnum">5</p>
+                <p className="texnum">Industries Served</p>
               </div>
               <div className="abnum2">
                 <p className="plusnum">16+</p>
-                <p className="texnum">Successfully Completed Projects</p>
+                <p className="texnum">Production Systems Built</p>
               </div>
               {/* <div className="abnum3">
                 <p className="plusnum">1</p>
@@ -492,7 +492,7 @@ const LandingPage = () => {
                     <a
                       href={whatsap}
                       target="_blank"
-                      rel="noopr noref">
+                      rel="noopener noreferrer">
                       <img
                         src={whatsapp}
                         alt="whatsapp"
@@ -510,7 +510,7 @@ const LandingPage = () => {
                     <a
                       href={`${emailAddress}`}
                       target="_blank"
-                      rel="noopener noref">
+                      rel="noopener noreferrer">
                       <img
                         src={mailer}
                         alt="email"
@@ -530,7 +530,7 @@ const LandingPage = () => {
                     <a
                       href={githubProfileUrl}
                       target="_blank"
-                      rel="thcgv tdhgcvn">
+                      rel="noopener noreferrer">
                       <img
                         src={gitty}
                         alt="github"
@@ -697,6 +697,7 @@ const LandingPage = () => {
               alt="Automation Prime Africa"
             />
             <div className="feat-card-body">
+              <p className="feat-sector">Automation Agency</p>
               <p className="feat-title">
                 <a
                   className="apa-link"
@@ -736,16 +737,16 @@ const LandingPage = () => {
               alt="Horizon Interpreters"
             />
             <div className="feat-card-body">
+              <p className="feat-sector">Language Services · United Kingdom</p>
               <p className="feat-title">
                 Horizon Interpreters: Professional Interpreting Platform
               </p>
               <p className="feat-desc">
-                Complete digital platform for a UK-based interpreting service
-                covering 47 languages. Custom website with animated hero and
-                booking form, Airtable database, 3 n8n workflows for booking
-                processing, reminders, and invoicing, Telegram notifications,
-                and Cloudflare email routing. Delivered as a paid client
-                project.
+                End-to-end platform for a UK interpreting company covering 47
+                languages. Custom website and booking form, Airtable database,
+                3 n8n workflows that process bookings, send reminders and handle
+                invoicing, Telegram alerts for interpreters, and Cloudflare
+                email routing. Live in production for a UK business.
               </p>
               <div className="techno feat-tags">
                 <p className="httt">React</p>
@@ -774,6 +775,7 @@ const LandingPage = () => {
               alt="LedgerEd"
             />
             <div className="feat-card-body">
+              <p className="feat-sector">Education</p>
               <p className="feat-title">
                 LedgerEd: School Financial Transparency Platform
               </p>
@@ -809,6 +811,7 @@ const LandingPage = () => {
               alt="Ember and Bun"
             />
             <div className="feat-card-body">
+              <p className="feat-sector">Hospitality</p>
               <p className="feat-title">
                 Ember &amp; Bun: AI Voice Demo Restaurant
               </p>
@@ -843,6 +846,7 @@ const LandingPage = () => {
               alt="OrthoClinic Pro"
             />
             <div className="feat-card-body">
+              <p className="feat-sector">Healthcare</p>
               <p className="feat-title">
                 OrthoClinic Pro: Clinic Management Platform
               </p>
@@ -877,6 +881,7 @@ const LandingPage = () => {
               alt="LegalFlow AI"
             />
             <div className="feat-card-body">
+              <p className="feat-sector">Legal</p>
               <p className="feat-title">
                 LegalFlow AI: Law Firm Case Management
               </p>
@@ -911,6 +916,7 @@ const LandingPage = () => {
               alt="Mama Tees Kitchen"
             />
             <div className="feat-card-body">
+              <p className="feat-sector">Hospitality</p>
               <p className="feat-title">
                 Mama Tee's Kitchen: AI Voice Concierge
               </p>

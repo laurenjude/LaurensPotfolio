@@ -1528,3 +1528,13 @@
     height: 160px;
   }
 }
+
+/* Sector label above each project title */
+.feat-sector {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--Accent-Sky-Blue);
+  margin-bottom: -6px;
+}

@@ -196,7 +196,7 @@ const NavBar = () => {
               <div className="firstpicons">
                 <img src={phonecall} alt="phonecall" />
 
-                <a href={whatsap} target="_blank" rel="noopr noref">
+                <a href={whatsap} target="_blank" rel="noopener noreferrer">
                   <img src={whatsapp} alt="whatsapp" />
                 </a>
 
@@ -211,7 +211,7 @@ const NavBar = () => {
                 <a
                   href={`${emailAddress}`}
                   target="_blank"
-                  rel="noopener noref"
+                  rel="noopener noreferrer"
                 >
                   <img src={mailer} alt="email" />
                 </a>
@@ -224,7 +224,7 @@ const NavBar = () => {
                   <img src={linkindon} alt="linkedin" />
                 </a>
 
-                <a href={githubProfileUrl} target="_blank" rel="thcgv tdhgcvn">
+                <a href={githubProfileUrl} target="_blank" rel="noopener noreferrer">
                   <img src={gitty} alt="github" />
                 </a>
               </div>
