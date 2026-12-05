@@ -276,10 +276,20 @@ p {
   height: 72px;
 }
 .nav-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-size: 1.2rem;
   font-weight: 500;
   text-decoration: none;
   letter-spacing: -0.01em;
+}
+.logo-mark {
+  flex: none;
+  border-radius: 7px;
+}
+[data-theme="dark"] .logo-mark {
+  box-shadow: 0 0 0 1px var(--line);
 }
 .nav-links {
   display: flex;
@@ -865,6 +875,16 @@ p {
 }
 .field ::placeholder {
   color: var(--faint);
+}
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form {
+  position: relative;
 }
 .form-status {
   font-size: 1rem;

@@ -2,11 +2,15 @@ import { useState } from "react";
 import { LINKS } from "../content";
 
 /*
-  Sends to the webhook in VITE_CONTACT_WEBHOOK when it is set.
-  Without it (or if the webhook fails), the message opens in the visitor's
-  email app, pre-filled and addressed to Lauren, so nothing is ever lost.
+  Messages go straight to Lauren's inbox through FormSubmit (formsubmit.co),
+  a free form-to-email service: no server, no n8n, nothing to keep running.
+  VITE_CONTACT_ENDPOINT can point it elsewhere later (for example the private
+  FormSubmit alias, so the address isn't in the page source).
+  If sending ever fails, the visitor gets a pre-filled email instead, so no
+  message is lost.
 */
-const WEBHOOK = import.meta.env.VITE_CONTACT_WEBHOOK;
+const ENDPOINT =
+  import.meta.env.VITE_CONTACT_ENDPOINT || `https://formsubmit.co/ajax/${LINKS.email}`;
 
 function mailtoHref({ name, email, message }) {
   const subject = `Project enquiry from ${name || "your website"}`;
@@ -16,25 +20,31 @@ function mailtoHref({ name, email, message }) {
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
+  const [honey, setHoney] = useState("");
   const [state, setState] = useState("idle"); // idle | sending | sent | error
 
   const set = (k) => (e) => setForm((f) => ({ ...f, [k]: e.target.value }));
 
   const submit = async (e) => {
     e.preventDefault();
-    if (!WEBHOOK) {
-      window.location.href = mailtoHref(form);
-      setState("mail");
-      return;
-    }
+    if (honey) return; // a bot filled the hidden field
     setState("sending");
     try {
-      const res = await fetch(WEBHOOK, {
+      const res = await fetch(ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, source: "laurens-potfolio" }),
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          message: form.message,
+          _replyto: form.email,
+          _subject: `New enquiry from ${form.name} via laurens-potfolio`,
+          _template: "table",
+          _captcha: "false",
+        }),
       });
-      if (!res.ok) throw new Error(String(res.status));
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) !== "true") throw new Error(data.message || String(res.status));
       setState("sent");
       setForm({ name: "", email: "", message: "" });
     } catch {
@@ -63,12 +73,15 @@ export default function ContactForm() {
           onChange={set("message")}
         />
       </div>
+      <div className="hp" aria-hidden="true">
+        <label htmlFor="cf-company">Leave this empty</label>
+        <input id="cf-company" tabIndex={-1} autoComplete="off" value={honey} onChange={(e) => setHoney(e.target.value)} />
+      </div>
       <button className="btn btn-solid" type="submit" disabled={state === "sending"}>
         {state === "sending" ? "Sending…" : "Send message"}
       </button>
       <p className="form-status" role="status" aria-live="polite">
         {state === "sent" && <span className="ok">Thanks, your message reached me. I usually reply within a day.</span>}
-        {state === "mail" && <span className="ok">Your email app should have opened with the message ready to send.</span>}
         {state === "error" && (
           <span className="bad">
             That didn't go through. <a href={mailtoHref(form)}>Send it by email instead</a> and nothing is lost.

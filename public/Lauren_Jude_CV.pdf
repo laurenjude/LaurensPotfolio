@@ -1,93 +1,402 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 2
+/Kids [ 3 0 R 8 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 11 0 R ]
 >>
 endobj
 4 0 obj
 <<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Length 7448
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 764.5354 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL (Lauren Jude Ifeloju Ogonno) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 747.5354 cm
+q
+.752941 .223529 .168627 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (AI AUTOMATION ENGINEER | SOFTWARE DEVELOPER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 727.5354 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4.5 Tm /F1 9.5 Tf 14 TL (laurenjude9@gmail.com \267 +234 903 558 6766 \267 Lagos, Nigeria) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 711.5354 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4.5 Tm /F1 9.5 Tf 14 TL (linkedin.com/in/lauren-jude-ifeloju-ogonno-97b90b1a2 \267 laurens-potfolio.vercel.app \267 automationprimeafrica.com) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 701.0315 cm
+Q
+q
+1 0 0 1 57.02362 675.0315 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 670.0315 cm
+q
+1 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 566.0315 cm
+q
+.176471 .176471 .176471 rg
+BT 1 0 0 1 0 88.5 Tm /F1 9.5 Tf 14 TL 1.643196 Tw (AI Automation Engineer and Software Developer with hands-on experience designing, building, and deploying) Tj T* 0 Tw 1.623404 Tw (end-to-end automated business systems. Have built and delivered 16+ production automation systems across) Tj T* 0 Tw .582142 Tw (healthcare, legal, education, hospitality, and translation services using n8n, React, Supabase, Airtable, and Vapi.) Tj T* 0 Tw .241989 Tw (Founder and Technical Lead of Automation Prime Africa, a technology company serving businesses across Africa) Tj T* 0 Tw .34245 Tw (with custom workflow automation, web applications, and AI voice systems. Combine strong frontend development) Tj T* 0 Tw 1.888027 Tw (skills \(React, Next.js, Node.js\) with deep workflow orchestration experience to deliver complete solutions that) Tj T* 0 Tw (eliminate manual processes and scale business operations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 540.0315 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (CORE SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 535.0315 cm
+q
+1 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 51.02362 497.0315 cm
+q
+.94902 .94902 .94902 rg
+n 0 32 493.2283 -32 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F2 9 Tf .176471 .176471 .176471 rg (AI & Automation:) Tj /F1 9 Tf ( n8n \(self-hosted & cloud\), Make.com, Zapier, Vapi \(AI Voice Agents\), Airtable, Workflow Design &) Tj T* (Orchestration, Process Automation, Webhook Architecture, API Integration, Business Process Analysis) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 492.7795 cm
+Q
+q
+1 0 0 1 51.02362 473.7795 cm
+q
+.94902 .94902 .94902 rg
+n 0 19 493.2283 -19 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf .176471 .176471 .176471 rg (Frontend Development:) Tj /F1 9 Tf ( React.js, Next.js, JavaScript, HTML5, CSS3, Tailwind CSS, Vite, Responsive Design) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 469.5276 cm
+Q
+q
+1 0 0 1 51.02362 437.5276 cm
+q
+.94902 .94902 .94902 rg
+n 0 32 493.2283 -32 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F2 9 Tf .176471 .176471 .176471 rg (Backend & Infrastructure:) Tj /F1 9 Tf ( Node.js, Supabase \(PostgreSQL, Auth, Row Level Security, Edge Functions\), MongoDB,) Tj T* (REST APIs, Self-hosted VPS \(Hetzner\), SSL/DNS Configuration, Cloudflare) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 433.2756 cm
+Q
+q
+1 0 0 1 51.02362 401.2756 cm
+q
+.94902 .94902 .94902 rg
+n 0 32 493.2283 -32 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F2 9 Tf .176471 .176471 .176471 rg (Integrations & APIs:) Tj /F1 9 Tf ( Twilio \(IVR, Voice Routing\), WhatsApp Business API, Telegram Bot API, Gmail API, Brevo SMTP,) Tj T* (Paystack, Vapi Web SDK, ElevenLabs, Deepgram, GPT-4) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 397.0236 cm
+Q
+q
+1 0 0 1 51.02362 378.0236 cm
+q
+.94902 .94902 .94902 rg
+n 0 19 493.2283 -19 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf .176471 .176471 .176471 rg (Tools & Platforms:) Tj /F1 9 Tf ( Git, GitHub, VS Code, Claude Code, Vercel, Postman, Cloudflare Email Routing) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 373.7717 cm
+Q
+q
+1 0 0 1 51.02362 354.7717 cm
+q
+.94902 .94902 .94902 rg
+n 0 19 493.2283 -19 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf .176471 .176471 .176471 rg (Languages:) Tj /F1 9 Tf ( English \(native\), French \(professional\)) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 350.5197 cm
+Q
+q
+1 0 0 1 57.02362 324.5197 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 319.5197 cm
+q
+1 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 299.5197 cm
+q
+BT 1 0 0 1 0 3.5 Tm 14 TL /F2 10.5 Tf .101961 .101961 .180392 rg (Founder & Technical Lead) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 285.5197 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Automation Prime Africa \267 Lagos, Nigeria \267 2025 \226 Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 254.5197 cm
+q
+.176471 .176471 .176471 rg
+BT 1 0 0 1 10 17.5 Tm /F1 9.5 Tf 13.5 TL (\177 Lead a 5-person technology company specializing in workflow automation, web development, and AI voice) Tj T* (systems for African businesses and international clients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 225.5197 cm
+q
+.176471 .176471 .176471 rg
+BT 1 0 0 1 10 17.5 Tm /F1 9.5 Tf 13.5 TL (\177 Designed, built, and delivered 16+ production automation systems across healthcare, legal, education,) Tj T* (hospitality, and translation services, each with end-to-end workflow orchestration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 183.0197 cm
+q
+.176471 .176471 .176471 rg
+BT 1 0 0 1 10 31 Tm /F1 9.5 Tf 13.5 TL (\177 Delivered Horizon Interpreters LTD \(UK translation company\): built a React website, 3 n8n automation) Tj T* (workflows, Airtable CRM with 47 languages, Twilio IVR phone system, branded HTML email templates,) Tj T* (Cloudflare email routing, and Telegram notifications. Self-hosted n8n on Hetzner VPS with SSL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 140.5197 cm
+q
+.176471 .176471 .176471 rg
+BT 1 0 0 1 10 31 Tm /F1 9.5 Tf 13.5 TL (\177 Built LedgerEd, a multi-role SaaS platform for school fee transparency: 4 user roles with Supabase Row Level) Tj T* (Security, two-step payment verification, payroll management, financial reporting, and CSV import. Validated with) Tj T* (a 2,000-student school in Cameroon. Deployed at ledgered.vercel.app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 98.01969 cm
+q
+.176471 .176471 .176471 rg
+BT 1 0 0 1 10 31 Tm /F1 9.5 Tf 13.5 TL (\177 Developed OrthoClinic Pro: a 5-workflow clinic management system \(patient registration, appointment) Tj T* (reminders, payment tracking with installment logic, deadline monitoring, end-of-treatment automation\) with a) Tj T* (React dashboard and public booking page. Validated as sellable by Nocodesquare community) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 55.51969 cm
+q
+.176471 .176471 .176471 rg
+BT 1 0 0 1 10 31 Tm /F1 9.5 Tf 13.5 TL -0.010777 Tw (\177 Deployed LegalFlow AI: law firm case management with 6 n8n workflows \(40+ nodes\), including load-balanced) Tj T* 0 Tw -0.119196 Tw (lawyer assignment, document classification, deadline tracking, billing/invoicing, and daily morning briefing. React) Tj T* 0 Tw (dashboard \(42 files, 2,155+ lines\)) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 5 0 obj
 <<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/F1 6 0 R
+/F2 7 0 R
 >>
 endobj
 6 0 obj
 <<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Author (\(anonymous\)) /CreationDate (D:20261117150836+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261117150836+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
+/Contents 9 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 9 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3049
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2189
 >>
 stream
-Gb!;eflkh:(4FM1S0q@Ia?lX,T%ZaU#WMpp$/N;c;O5IK&Qts2+h;4Xa7lab?l:=;geL(!+L^AMcIr*=fOWs]f"ZhpdF!p0T%[^:1g?(/R3'Vm1n#H_H!j](rLR^`DV(Rgf/%j,pTP08S$ll=\i+D4qj'<_-s[nP9Y7h>#Hi'#6]Smtl)G+$a/hgW9HT1Se(K=CnlnDH9,Ye@29ik_ljkD[BDak;LY$=bdIWo[L\i+4`B2/gm<>,Xj)We\<n5fB%*rV^ATi>_S=Nqld-0Kffu7V]U&WL3noXSJ3#U,ck^#)"]GaM9+dfS\R&g86O0<n^R=6TR9`t&hd@b'/1e-@&dGQ+i2%u)ia>Md5h&a7L>`T)T9>9;]DQheH+-5)QAd2Os,u4\kL;:7rU&p8JQA6YbEkW:YgJWT_d\%gWP,7<NPd^KNlQe5ma@JknNi)o=9U6sc!`nB&c#Ouf,Sb+?(9%S,3rBka=gi%T+;pV2\=hUJRg";ZQn*Y8NVR=0GrhBh@6qdc9u!3j%k%C'>/Y=)C.Vg^4oTjl0`+iKS\.1Cop.I\I2gbnGOZiNl!roPh<p:mE7^]0AG>aeNV`TDfX/o+k5l'\h3W$-O?oXd.:US$@W=q;\]F5Bb3=T:J`6fnmmXsb'u%mQ=O$l_1Vr+%;ogc"N((B9BO6KCeF1m1+\s;m_8dHP93ho;@-<iR7Gr1<a^k]1[9`85Vdtl7b:)+U3F?DGI:.8(+.cO=7fm:VV0;SB-)h<25jPY^Xa2Y*+I-*<,D#+R*SYYB!%Z?hHkenHK-J$?O[0tbkq``OaXe#aMaY9.<Q\5UB2NdR:[^]e1K*3b.IL]`KX2d[BNcZtc8(nM'PYkT&MLV#ZUC1mZ8eF=kRY$OVm;,rMLZQT<\YR=U+p:(a[M]!/*/`Ie=M;F.9DF=,aTI%+!iJpPeo_d)G=B];/P&&_Y"npf.q$*K-J3=F>)+t73q>+YSqW0k6,.P7#=cA.L&h_P5o)cfs+f.EAM0O.Nuh6^N6Qgdg!5BEW1Sno_X%E+^Ra&h23W'kiT+do7I"-S)70VPTe):S(FJsL7BVq0kD9)3:8:_C0>4&CQm0@6p-601+KX4Pcr`B.#1p:(,9WfegrGh!DG&C5_KI^B]3/G<SgS^@6P\RI*[,D#^(NO9K)ik2BGYdEO"iE878a(o=RAmXiS9s=:X`45RV_3Wtr>/OWAg7<*B-=@-Ibd7<P_AC!E0]8u50uH,gC=G#(D5]5"kXAtX<3*ZfI.He%\\G8`1V+4\Y(jh@t.N(8d9]O$;c<tn'.#]F#gFO"d78l5fk)]m4%6[LT>j4%j]pVS9c3`Bh'*riW+bS)!?kuH!ViFUbA%J[7fYEjFcbi^K*DeY$(!Y1e<.RX`LcKG[s[&g_XeQ1=m&[Q/7M/:K^5!NWshS:jm]to.uD5cm5c%;QdD%BfLj26dOmJS6XVfepufnPqY\ohC06V8A'5-d7.%8r<2i-^o_O*uY@Vc23?)61&jJHPESb_$?>kd(C5O-ihMq[7XmOcl8ApMmk%?F/R6E31?#ga]sD_))rWK3];I>k^LeUA$Q1_Lo#LCs/&=5E?7bs!p>BNu9J5BZbrOe[]l</ifI<YtjoEc-DGOjN3P3ps`h2SLOS8a1&_VqJ(ml54JJsbYtoh3ZYsu\X4R,`=&q%C.C<c^:oD"#lFaf0!Og?5@G0.CVAYM@'UMN1)2EmjrTAcH\&IDR%@SZN%4Zu,][V3<:G?*2U-t)p7'-V;rC#*;CA[48ET#tpT"$<h]AWl:=Ac^G."1<MP62`@9'!:iK0oaT3qs;9HtUb3I!_RqH&I3YcCpIHTlH;TR?J^EGhu;/GKZ@hFu'_&U&lVF<T-+5&9TjU)JK/.-<co=b"MXd50=RQQNAQUP<Rfa$JP1FpT($Z7;;m!G@r`@"sa%m!I!/hZ2goMjFTOnpPo54[gQ!_(AJB+tG'C3(5&3W(/6X([qQP'oQs9rrRS^Abu+.+22?<j#%3N[,2o&o4g*B)dOGESusWl:UYrOhcjE"couA<Ejok#b?e4b@$TR8j/R%PW`MDA<DRDmo_g\\c^^f@qn9ICNhmfbi#\?XPg:>mnaXoh@Qi%@*RdePp3/+J3V*;VAVp_G2ToggNSWoc>ppr4K4ZK`!Y;]/#nI/bjmT5<'_15NA#fdgm2hbT?T7G0AJIc+:+(r_!i[Z/or6k*LkMeCT7N'`s'P7EMa/>L1Q^DeRr\r5krb]Vk?2j4lspAd\l!@i=WVIIT17,o];G8eaLV!X\CD.=OK&!bnPp$]-7O951o'U-"S)*,V]>pkK=cF-Y+>rbjh*@O9NUD[DWeGV2o*tdBA5V0N[O!98=l8V<WV'UlPrkaPcSD#O#B6W6j]-okRiX:`/*R_KYt7\VH37=f;*!K1og(@<=Zu'(Q3U*@d[3u8d/m4Q*.][eRG8'I0NoIolod#$+>jNggc@Z4<9,joX$6F>]`jM*2e`i.B+d.mCHGN(,hljk9YTa;]0TH%N23qQ'0je<D(d^5u[_@88c%ir*FOH9gT0@W9?OOS-D,D4iN8?)VT_Y1;#/+b[M<Q:bX.Mh(iq3]dC!bO%`N?OU1XD;9@6kbfDLibJKMmP&OX%%RSo)>Oth:fS'4')(0U5*<)sWiF-N_rA7B(^@J;li2,80*8?3iRH?#F*!t[h2'[@DK6S%3K(=gO@[34ZU'7Kq#:X#;mAL(I8VGsoq!KitCS<M"Ai.G6I;l7XJ0n@9.-73pItNt/!X#-YKoqf7Y%9/)\A$rk74Ge2j=+a<L6`(r'0iqmpU&,!/6g@F91)Eg;TpAa1RD!HSj985].?<gN$@Z^o*sF$!/5@bB;(h06"O=ePg)!RBf^s\*+^,u-=HLmjm9>5Y;3/`aoSDtWo;VmKVs0!1qY>8Y0pcRA(/sOUBtqud'MRO_E^UkNf#fP$8n@Z#;#5c)1l/0RkdNq4s>f#&*j0;^i^SRO3U^B/,^o]6(r3*,5$3HHjuc,oa$d+_NX(c&Zb94rGM^)_[Uid@m-J["c&9obqb%B%Uup665Km,7k-8UL@+kV8DTU!Q.'jE?ZRR\I/~>endstream
+Gau`T>C5*_&q0MXR$[2$XXoC+Y'H4LYuAWBL2?S&0+\F]Le3*t5cO%PhZH]</T2;D?2Ijl6A#uoR58L$bV5\"?@i,O$_jt\:9O^+6;$ASFPC(n-?PXqI6.eE^[)E`SM9>a2!B)9SZ(/ZGrXRh#6!s4TVl#-35ROs-O1ZL!_NfLP>SsTmh31uKT>MQ_19f\O^%\#$:Y?bs"sAKYj%<D)W/mX,uRM$8u@4+"b0<T==I!;[H<oj[.6_PcF=X16"XUX05)s(P!2R'PAWHq;=om3YE\rYa$OCNjS4n(jA=9.l2,b/el4E:1j!s.04\7^\`%kRXABN[DGlePMn=0bb'5O>>]3A1Oks.cBiS<k]LDj,12Fm@\\DLOjBUnXG9&"dpm:T+Ad."/?">tIf'H-4lG)<N=3-05999Yg%d5!BIo1RQd(A4no"-RaRC8>[1fM9(VjYVGY[TW^\b^]"H$f:G8u:o[j[.@`c]#)uk"6;^F&m7^PS=OdBe'V#4rBnP9C:sqs22:[RarOQ\160j);_*+Q,6NXs&O,L[rHd\P_?CR2?tLHbR,L*1Wf5,e5E>-2[0Lq,qkY,a`(ILc_K29Kl;QXc"L`/(mh94W+qZh`mZZ=Wds?'4`Ybe*h4!o_5]p1XC$UY/_YbCj2rtT\d-XeMpbii$CdkqVte(LcAWR^!37r[1)Ebnb]oH4hC`Hr%1,FGd;/eV5C*uN/raGK>aQh=dX9#F`Ml[)WS5#uXH=K%b&`j9o#@V#Vp6AL<sTo2D)ODC'u7np%/eS%cF%9[*Y7bWj]\/!2.m\Klr!#q%RE\TNT[B/rY\$,itpsc!A<1q>WT^"n*ntHLRi)m5/@F![mMGE86]3/ar\T<DV%R'\s*RGH(BaM@(V^6N!W"8NJ[QT4l(S=Qq&=j[eSUCGm,K&qZE:kK`]Q/@KEN3^$cW`'R%>7<ad)NNF+heBl>hU'0;\b4D-IHI<64V5\EdI3t.Zp<6"n"kbY,R^ZF]XWa%+Y2\1ahM]Y3MOCH(4iBU,AaK!`%ER-*e=$eE?+9`]D4q-2Zs5!55&&!^9:]Sjl+`a@h[nE"R]^gC4Zo8_r7g2)QE6r0ci+qBEbkmfCA^&9/P28@"S<#(33@c"mf0Aoqs-aD1mdRJ9IlA;ZE.qa/,ulcs)74PXrOho-jXq4XF^C$-KjQ^A3I4P&s"Q[^;.4KOa51iN>fj4=$0ff)kWc?fMc23"E;qup1c[^[j&TH[?$5iTg?(d*%t`[('79l9M^l1;ISblebk'<:[6V3$d_*`o'3(.ehBhAeSm&J(L7[r4#,QkQSJS]@cX\Hr_ec[*J4$JECS'f`=Jm)iUnkA$b^ASE<ZrK9hEP907NFh;a(\dnLg)[#kmk:cHoU&n[km50dsT%.-NEt29#m87^RpRNRt'8B:NV']3Ou]3WRl+l48P!G;F##F4s%+e<51YI30O9*K"Ajm*JVH;Mk&eq?LM:WpoD'0PLXreNPgf^9B(@H?\jE?i7(OZXVK]X[X7G[0s02b#4=s5QdjnUF$+BX>&E7dOh"IB-R&Fl:o8+Q!JTs%UQYc'=jjad\U2rDb-:L3>*_N]`(Yo?<7Opl%]^@>Q\nH+#K183gk2GM'l%8hkKT*9:r@.^d]`DWT"*n%^_Vo`G$QQ.D[_V\ZNe(EB?YZIJNB[01fd2^;kEqMpq2s@kZ&jIbI3-%!]l0g!;,"R2kaOaaY5C.a>cmo-#KEC58q1<%)t(;`n7$cTW-'m^?lPINOq:GUjC%n6stUT:%g133t3b/"Y[Zt]5Kmu#9I1jO0<Ic>Yji\)TZ15mD#[F7:H5hCM;5_F?71`7*'_Hh+14$R&SZ8V3jYJ6l/KtK7&r9Yfnf)Ag]p:PSL(%e<_Pl?hn=gCnL/*YR00ZUU^G_h&Lba4JKW)4P(cgp$C>c9ohhCKr/:F*=m5_DWGu#`--kf7>^Z%r-??"d2Oo'f1LrciCuI]Buh"J1J'3\b.mt6JRkf54DX=+,h2d\l[UmSh/)#bn-p;,R-4()V=M<[H_fdnoL]J&+eAu^.(laorR4L6?`%f`NO4:j(6fu0![8T(PM3&n$n7(n:W`76$9)q+hgL,+$Zj_<NE=(-[];EAaUM/1>NI1GT/#!ui3;rl`H%+:\a*[EgsqDhIWS)`+/6*t"2+AGXE)Wn^b3a!F'tAfrCV.!]"Lm0h`7Q)*8:<l$)aQu!(7CW0)~>
+endstream
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2189
+/Author (\050anonymous\051)
+/CreationDate (D\07220261117150836\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261117150836\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (\050anonymous\051)
+/Trapped /False
 >>
-stream
-Gau`T>C5*_&q0MXR$[2$XXoC+Y'H4LYuAWBL2?S&0+\F]Le3*t5cO%PhZH]</T2;D?2Ijl6A#uoR58L$bV5\"?@i,O$_jt\:9O^+6;$ASFPC(n-?PXqI6.eE^[)E`SM9>a2!B)9SZ(/ZGrXRh#6!s4TVl#-35ROs-O1ZL!_NfLP>SsTmh31uKT>MQ_19f\O^%\#$:Y?bs"sAKYj%<D)W/mX,uRM$8u@4+"b0<T==I!;[H<oj[.6_PcF=X16"XUX05)s(P!2R'PAWHq;=om3YE\rYa$OCNjS4n(jA=9.l2,b/el4E:1j!s.04\7^\`%kRXABN[DGlePMn=0bb'5O>>]3A1Oks.cBiS<k]LDj,12Fm@\\DLOjBUnXG9&"dpm:T+Ad."/?">tIf'H-4lG)<N=3-05999Yg%d5!BIo1RQd(A4no"-RaRC8>[1fM9(VjYVGY[TW^\b^]"H$f:G8u:o[j[.@`c]#)uk"6;^F&m7^PS=OdBe'V#4rBnP9C:sqs22:[RarOQ\160j);_*+Q,6NXs&O,L[rHd\P_?CR2?tLHbR,L*1Wf5,e5E>-2[0Lq,qkY,a`(ILc_K29Kl;QXc"L`/(mh94W+qZh`mZZ=Wds?'4`Ybe*h4!o_5]p1XC$UY/_YbCj2rtT\d-XeMpbii$CdkqVte(LcAWR^!37r[1)Ebnb]oH4hC`Hr%1,FGd;/eV5C*uN/raGK>aQh=dX9#F`Ml[)WS5#uXH=K%b&`j9o#@V#Vp6AL<sTo2D)ODC'u7np%/eS%cF%9[*Y7bWj]\/!2.m\Klr!#q%RE\TNT[B/rY\$,itpsc!A<1q>WT^"n*ntHLRi)m5/@F![mMGE86]3/ar\T<DV%R'\s*RGH(BaM@(V^6N!W"8NJ[QT4l(S=Qq&=j[eSUCGm,K&qZE:kK`]Q/@KEN3^$cW`'R%>7<ad)NNF+heBl>hU'0;\b4D-IHI<64V5\EdI3t.Zp<6"n"kbY,R^ZF]XWa%+Y2\1ahM]Y3MOCH(4iBU,AaK!`%ER-*e=$eE?+9`]D4q-2Zs5!55&&!^9:]Sjl+`a@h[nE"R]^gC4Zo8_r7g2)QE6r0ci+qBEbkmfCA^&9/P28@"S<#(33@c"mf0Aoqs-aD1mdRJ9IlA;ZE.qa/,ulcs)74PXrOho-jXq4XF^C$-KjQ^A3I4P&s"Q[^;.4KOa51iN>fj4=$0ff)kWc?fMc23"E;qup1c[^[j&TH[?$5iTg?(d*%t`[('79l9M^l1;ISblebk'<:[6V3$d_*`o'3(.ehBhAeSm&J(L7[r4#,QkQSJS]@cX\Hr_ec[*J4$JECS'f`=Jm)iUnkA$b^ASE<ZrK9hEP907NFh;a(\dnLg)[#kmk:cHoU&n[km50dsT%.-NEt29#m87^RpRNRt'8B:NV']3Ou]3WRl+l48P!G;F##F4s%+e<51YI30O9*K"Ajm*JVH;Mk&eq?LM:WpoD'0PLXreNPgf^9B(@H?\jE?i7(OZXVK]X[X7G[0s02b#4=s5QdjnUF$+BX>&E7dOh"IB-R&Fl:o8+Q!JTs%UQYc'=jjad\U2rDb-:L3>*_N]`(Yo?<7Opl%]^@>Q\nH+#K183gk2GM'l%8hkKT*9:r@.^d]`DWT"*n%^_Vo`G$QQ.D[_V\ZNe(EB?YZIJNB[01fd2^;kEqMpq2s@kZ&jIbI3-%!]l0g!;,"R2kaOaaY5C.a>cmo-#KEC58q1<%)t(;`n7$cTW-'m^?lPINOq:GUjC%n6stUT:%g133t3b/"Y[Zt]5Kmu#9I1jO0<Ic>Yji\)TZ15mD#[F7:H5hCM;5_F?71`7*'_Hh+14$R&SZ8V3jYJ6l/KtK7&r9Yfnf)Ag]p:PSL(%e<_Pl?hn=gCnL/*YR00ZUU^G_h&Lba4JKW)4P(cgp$C>c9ohhCKr/:F*=m5_DWGu#`--kf7>^Z%r-??"d2Oo'f1LrciCuI]Buh"J1J'3\b.mt6JRkf54DX=+,h2d\l[UmSh/)#bn-p;,R-4()V=M<[H_fdnoL]J&+eAu^.(laorR4L6?`%f`NO4:j(6fu0![8T(PM3&n$n7(n:W`76$9)q+hgL,+$Zj_<NE=(-[];EAaUM/1>NI1GT/#!ui3;rl`H%+:\a*[EgsqDhIWS)`+/6*t"2+AGXE)Wn^b3a!F'tAfrCV.!]"Lm0h`7Q)*8:<l$)aQu!(7CW0)~>endstream
+endobj
+11 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 57.02 713.54 283.538 724.54 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057lauren\055jude\055ifeloju\055ogonno\05597b90b1a2)
+>>
+/P 3 0 R
+>>
 endobj
 xref
-0 11
+0 12
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000524 00000 n 
-0000000728 00000 n 
-0000000796 00000 n 
-0000001076 00000 n 
-0000001141 00000 n 
-0000004281 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000148 00000 n 
+0000000366 00000 n 
+0000007866 00000 n 
+0000007907 00000 n 
+0000008014 00000 n 
+0000008126 00000 n 
+0000008325 00000 n 
+0000010606 00000 n 
+0000010931 00000 n 
 trailer
 <<
-/ID 
-[<21c9078ad3d785c628ba6eb1bbc1603c><21c9078ad3d785c628ba6eb1bbc1603c>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
-/Size 11
+/Size 12
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <21c9078ad3d785c628ba6eb1bbc1603c> <21c9078ad3d785c628ba6eb1bbc1603c> ]
 >>
 startxref
-6562
+11182
 %%EOF

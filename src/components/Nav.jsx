@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { NAV, LINKS } from "../content";
+import LogoMark from "./LogoMark";
 
 function readTheme() {
   return document.documentElement.getAttribute("data-theme") || "light";
@@ -33,7 +34,8 @@ export default function Nav() {
     <header className={`nav ${scrolled ? "nav-scrolled" : ""}`}>
       <div className="nav-inner wrap">
         <a href="#top" className="nav-name" onClick={() => setOpen(false)}>
-          Lauren Jude
+          <LogoMark />
+          <span>Lauren Jude</span>
         </a>
         <nav className={`nav-links ${open ? "open" : ""}`} aria-label="Main">
           {NAV.map((n) => (

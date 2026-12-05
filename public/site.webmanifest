@@ -1,0 +1,11 @@
+{
+  "name": "Lauren Jude",
+  "short_name": "Lauren Jude",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "theme_color": "#f5f1e8",
+  "background_color": "#f5f1e8",
+  "display": "browser"
+}
