@@ -50,9 +50,14 @@
         "gender": "Male",
         "pronouns": "he/him",
         "jobTitle": "AI Automation Engineer",
+        "seeks": {
+          "@type": "Demand",
+          "description": "Client automation projects, and full-time AI automation engineering roles: remote worldwide, or on-site and hybrid in Nigeria"
+        },
         "description": "Lauren Jude is a Lagos-based AI automation engineer and the founder and technical lead of Automation Prime Africa. He builds n8n workflow automation, AI voice agents and React platforms for businesses in healthcare, legal, hospitality, language services and education.",
         "url": "https://laurens-potfolio.vercel.app/",
         "image": "https://laurens-potfolio.vercel.app/og-image.png",
+        "alumniOf": { "@type": "EducationalOrganization", "name": "TS Academy" },
         "email": "mailto:laurenjude9@gmail.com",
         "address": {
           "@type": "PostalAddress",
@@ -72,7 +77,9 @@
           "React",
           "Supabase",
           "Airtable",
-          "Workflow automation"
+          "Workflow automation",
+          "Twilio",
+          "PostgreSQL"
         ],
         "sameAs": [
           "https://www.linkedin.com/in/lauren-jude-ifeloju-ogonno-97b90b1a2",
@@ -82,20 +89,36 @@
       }
     </script>
 
+    <meta name="theme-color" content="#f5f1e8" />
+    <script>
+      // Set the colour theme before the page paints, so there is no flash.
+      (function () {
+        var t = "light";
+        try { t = localStorage.getItem("lj-theme") || "light"; } catch (e) {}
+        var d = document.documentElement;
+        d.setAttribute("data-theme", t);
+        // Entrance animations: hide reveal content before first paint so it never
+        // flashes, but show everything after 4 seconds no matter what.
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (!reduce && "IntersectionObserver" in window) {
+          d.classList.add("motion");
+          setTimeout(function () { d.classList.add("reveal-all"); }, 4000);
+        }
+      })();
+    </script>
     <style>
-      body { margin: 0; background: #121212; }
+      body { margin: 0; background: #f5f1e8; color: #1b1a17; }
+      [data-theme="dark"] body { background: #12110e; color: #eee9de; }
       .seo-fallback {
         max-width: 720px;
         margin: 0 auto;
         padding: 80px 24px;
-        color: #ffffff;
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-family: Georgia, "Times New Roman", serif;
         line-height: 1.6;
       }
-      .seo-fallback h1 { font-size: 40px; margin: 0 0 8px; }
-      .seo-fallback h2 { font-size: 16px; margin: 0 0 24px; color: #039be5; font-weight: 600; }
-      .seo-fallback p { color: #d0d0d0; }
-      .seo-fallback a { color: #ffffff; }
+      .seo-fallback h1 { font-size: 40px; margin: 0 0 8px; font-weight: 500; }
+      .seo-fallback h2 { font-size: 15px; margin: 0 0 24px; font-weight: 500; font-family: ui-monospace, Menlo, monospace; text-transform: uppercase; letter-spacing: .06em; }
+      .seo-fallback a { color: inherit; }
     </style>
   </head>
   <body>
@@ -106,28 +129,33 @@
       -->
       <main class="seo-fallback">
         <h1>Lauren Jude</h1>
-        <h2>AI Automation Engineer · Founder, Automation Prime Africa · Lagos, Nigeria</h2>
+        <h2>AI Automation Engineer · Founder &amp; Technical Lead, Automation Prime Africa · Lagos, Nigeria</h2>
         <p>
           Lauren Jude is a Lagos-based AI automation engineer and the founder and
           technical lead of
           <a href="https://automationprimeafrica.com">Automation Prime Africa</a>.
-          He builds complete automation platforms for businesses, from branded
-          React dashboards and Supabase databases to n8n workflow automation and
-          AI voice agents that answer real phone calls.
+          He builds complete automation systems for businesses: React dashboards,
+          Supabase databases, n8n workflows and AI voice agents that answer real
+          phone calls. He has sixteen systems in production across five industries.
         </p>
         <p>
-          He has built and deployed systems across five sectors: healthcare
-          (OrthoClinic Pro, a clinic management platform), legal (LegalFlow AI,
-          a law firm case management system), hospitality (an AI voice concierge
-          for restaurants), language services (a booking and invoicing platform
-          for a UK interpreting company covering 47 languages) and education
-          (LedgerEd, a school financial transparency platform).
+          Selected work: Horizon Interpreters, a booking, reminder, invoicing and
+          phone routing system for a UK interpreting company covering 47 languages;
+          LedgerEd, a school finance platform with two-person payment verification,
+          piloted in Yaoundé, Cameroon; OrthoClinic Pro, a clinic management
+          platform with five automated workflows; LegalFlow AI, a law firm case
+          management system; and an AI voice concierge that takes restaurant orders
+          and reservations by phone.
         </p>
         <p>
-          Contact Lauren Jude at
-          <a href="mailto:laurenjude9@gmail.com">laurenjude9@gmail.com</a>, on
+          He is available for client projects and open to full-time roles, remote
+          anywhere or on-site and hybrid in Nigeria. Book an intro call at
+          <a href="https://calendly.com/laurenjude9/intro-call">calendly.com/laurenjude9/intro-call</a>,
+          email <a href="mailto:laurenjude9@gmail.com">laurenjude9@gmail.com</a>,
+          or find him on
           <a href="https://www.linkedin.com/in/lauren-jude-ifeloju-ogonno-97b90b1a2">LinkedIn</a>
-          or on <a href="https://github.com/laurenjude">GitHub</a>.
+          and <a href="https://github.com/laurenjude">GitHub</a>.
+          <a href="/Lauren_Jude_CV.pdf">Download his CV (PDF)</a>.
         </p>
       </main>
     </div>
