@@ -1,0 +1,39 @@
+# Lauren Jude
+
+> Lauren Jude is an AI automation engineer based in Lagos, Nigeria, and the founder and technical lead of Automation Prime Africa. He builds complete automation systems for businesses: React dashboards, Supabase databases, n8n workflows and AI voice agents that answer real phone calls. He has sixteen systems in production across healthcare, legal, hospitality, language services and education, and works with clients worldwide.
+
+Lauren is available for client projects (book a free 30 minute intro call at https://calendly.com/laurenjude9/intro-call) and open to full-time AI automation engineering roles, remote anywhere or on-site and hybrid in Nigeria. Pronouns: he/him.
+
+## What he builds
+
+- Booking, reminder and follow-up systems that run without admin staff
+- Automatic invoicing, receipts and payment tracking
+- Staff dashboards and client portals (React, Supabase)
+- AI phone agents that take orders, book tables and escalate complaints (Vapi, Twilio)
+- Finance tracking with two-person approval and audit trails
+- Integrations between the apps a business already uses: Airtable, Google Workspace, WhatsApp, Telegram, email
+
+## Selected work
+
+- [Horizon Interpreters](https://horizoninterpreters.uk): paying client in Cardiff, UK. Bookings website for 47 languages connected to three n8n workflows (Airtable records, confirmations, Telegram alerts, reminders, automatic invoices) plus a Twilio phone menu that routes calls by language. Workflow runs cut by 90 percent.
+- [LedgerEd](https://ledgered.vercel.app): school finance SaaS piloted with a school of about 2,000 students in Yaoundé, Cameroon. Four roles, two-person payment verification, database-level audit log, payroll approvals and five reports. Public demo on a fictional school.
+- [OrthoClinic Pro](https://the-clinic-black.vercel.app): clinic management platform with a staff dashboard, a public booking page and five n8n workflows for registration, appointment reminders, payments and treatment follow-up.
+- [LegalFlow AI](https://legal-flow-ai.vercel.app): law firm case management with six workflows covering intake and lawyer assignment, document sorting, deadlines, client updates, billing and a morning briefing.
+- [AI Voice Concierge](https://ember-and-bun-gules.vercel.app): AI phone agent for restaurants with three independent backend paths, WhatsApp confirmations and kitchen alerts. Talk to it in the browser on the Ember & Bun demo.
+
+## Toolkit
+
+n8n, Make.com, Zapier, webhooks and APIs; Vapi, Twilio, ElevenLabs, Deepgram; Supabase, PostgreSQL, Airtable, MongoDB; React, Next.js, Vite, Tailwind CSS; Vercel, Hetzner VPS, Cloudflare, Claude Code.
+
+## Background
+
+Frontend developer and former digital strategist at GDM Group. Started building AI automation in early 2025 and graduated from the TS Academy AI and Automation programme (Phoenix Cohort, 2026). Shares his build process on LinkedIn under the motto "Build, don't apply".
+
+## Links
+
+- [Portfolio](https://laurens-potfolio.vercel.app/)
+- [CV (PDF)](https://laurens-potfolio.vercel.app/Lauren_Jude_CV.pdf)
+- [LinkedIn](https://www.linkedin.com/in/lauren-jude-ifeloju-ogonno-97b90b1a2)
+- [GitHub](https://github.com/laurenjude)
+- [Automation Prime Africa](https://automationprimeafrica.com)
+- Contact: the form on the portfolio, or book a call on Calendly

@@ -15,6 +15,7 @@ import {
   STEPS,
   TOOLKIT,
   HIRING_POINTS,
+  FAQ,
 } from "../content";
 
 const ext = { target: "_blank", rel: "noopener noreferrer" };
@@ -284,10 +285,29 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ---------- FAQ ---------- */}
+        <section className="section wrap faq" id="faq">
+          <Label n="05">Questions people ask</Label>
+          <h2 className="section-title" data-reveal>
+            The short answers
+          </h2>
+          <div className="faq-list">
+            {FAQ.map((f, i) => (
+              <details className="faq-item" key={f.q} data-reveal style={{ "--i": i }}>
+                <summary>
+                  <h3>{f.q}</h3>
+                  <span className="faq-icon" aria-hidden="true" />
+                </summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
         {/* ---------- CONTACT ---------- */}
         <section className="section wrap contact" id="contact">
           <div className="contact-text">
-            <Label n="05">Start here</Label>
+            <Label n="06">Start here</Label>
             <h2 className="section-title" data-reveal>
               Tell me what keeps slipping through the cracks.
             </h2>

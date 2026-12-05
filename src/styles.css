@@ -803,6 +803,63 @@ p {
   font-size: 1.05rem;
 }
 
+/* ---------- faq ---------- */
+.faq-list {
+  margin-top: clamp(28px, 4vw, 44px);
+  border-top: 1px solid var(--line);
+  max-width: 860px;
+}
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 0;
+  cursor: pointer;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary h3 {
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+}
+.faq-item summary:hover h3 {
+  color: var(--accent);
+}
+.faq-icon {
+  position: relative;
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+.faq-icon::before,
+.faq-icon::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 6px;
+  height: 1.6px;
+  background: var(--ink);
+  transition: transform 0.35s var(--ease-back);
+}
+.faq-icon::after {
+  transform: rotate(90deg);
+}
+.faq-item[open] .faq-icon::after {
+  transform: rotate(0deg);
+}
+.faq-item p {
+  padding: 0 0 22px;
+  max-width: 68ch;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
 /* ---------- contact ---------- */
 .contact {
   display: grid;

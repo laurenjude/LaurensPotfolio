@@ -8,12 +8,14 @@
     <link rel="manifest" href="/site.webmanifest" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lauren Jude | AI Automation Engineer in Lagos | Founder, Automation Prime Africa</title>
+    <title>Lauren Jude | AI Automation Engineer & n8n Developer in Lagos, Nigeria</title>
     <meta
       name="description"
       content="Lauren Jude is a Lagos-based AI automation engineer and the founder of Automation Prime Africa. He builds n8n workflows, AI voice agents and React platforms for businesses in healthcare, legal, hospitality, language services and education."
     />
     <meta name="author" content="Lauren Jude" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary" />
     <link rel="canonical" href="https://laurens-potfolio.vercel.app/" />
 
     <!-- Open Graph / social previews -->
@@ -41,51 +43,235 @@
 
     <!-- Structured data: tells Google and AI assistants exactly who Lauren Jude is -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Lauren Jude",
-        "alternateName": "Lauren Jude Ifeloju Ogonno",
-        "gender": "Male",
-        "pronouns": "he/him",
-        "jobTitle": "AI Automation Engineer",
-        "seeks": {
-          "@type": "Demand",
-          "description": "Client automation projects, and full-time AI automation engineering roles: remote worldwide, or on-site and hybrid in Nigeria"
-        },
-        "description": "Lauren Jude is a Lagos-based AI automation engineer and the founder and technical lead of Automation Prime Africa. He builds n8n workflow automation, AI voice agents and React platforms for businesses in healthcare, legal, hospitality, language services and education.",
-        "url": "https://laurens-potfolio.vercel.app/",
-        "image": "https://laurens-potfolio.vercel.app/og-image.png",
-        "alumniOf": { "@type": "EducationalOrganization", "name": "TS Academy" },
-        "email": "mailto:laurenjude9@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Lagos",
-          "addressCountry": "NG"
-        },
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Automation Prime Africa",
-          "url": "https://automationprimeafrica.com"
-        },
-        "knowsAbout": [
-          "AI automation",
-          "n8n",
-          "AI voice agents",
-          "Vapi",
-          "React",
-          "Supabase",
-          "Airtable",
-          "Workflow automation",
-          "Twilio",
-          "PostgreSQL"
-        ],
-        "sameAs": [
-          "https://www.linkedin.com/in/lauren-jude-ifeloju-ogonno-97b90b1a2",
-          "https://github.com/laurenjude",
-          "https://automationprimeafrica.com"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://laurens-potfolio.vercel.app/#lauren",
+      "name": "Lauren Jude",
+      "alternateName": [
+        "Lauren Jude Ifeloju Ogonno",
+        "Lauren Ogonno"
+      ],
+      "gender": "Male",
+      "jobTitle": "AI Automation Engineer",
+      "url": "https://laurens-potfolio.vercel.app/",
+      "image": "https://laurens-potfolio.vercel.app/og-image.png",
+      "email": "mailto:laurenjude9@gmail.com",
+      "description": "Lauren Jude is a Lagos-based AI automation engineer and the founder and technical lead of Automation Prime Africa. He builds n8n workflow automation, AI voice agents, Supabase databases and React dashboards for businesses in healthcare, legal, hospitality, language services and education.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lagos",
+        "addressCountry": "NG"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Lagos, Nigeria"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://automationprimeafrica.com/#organization",
+        "name": "Automation Prime Africa",
+        "url": "https://automationprimeafrica.com",
+        "founder": {
+          "@id": "https://laurens-potfolio.vercel.app/#lauren"
+        }
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "TS Academy"
+      },
+      "knowsAbout": [
+        "AI automation",
+        "Workflow automation",
+        "n8n",
+        "Make.com",
+        "Zapier",
+        "AI voice agents",
+        "Vapi",
+        "Twilio",
+        "Supabase",
+        "PostgreSQL",
+        "Airtable",
+        "React",
+        "Next.js",
+        "Business process automation"
+      ],
+      "seeks": {
+        "@type": "Demand",
+        "description": "Client automation projects, and full-time AI automation engineering roles: remote worldwide, or on-site and hybrid in Nigeria"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/lauren-jude-ifeloju-ogonno-97b90b1a2",
+        "https://github.com/laurenjude",
+        "https://automationprimeafrica.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://laurens-potfolio.vercel.app/#website",
+      "url": "https://laurens-potfolio.vercel.app/",
+      "name": "Lauren Jude",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://laurens-potfolio.vercel.app/#lauren"
       }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://laurens-potfolio.vercel.app/#profile",
+      "url": "https://laurens-potfolio.vercel.app/",
+      "name": "Lauren Jude | AI Automation Engineer in Lagos, Nigeria",
+      "isPartOf": {
+        "@id": "https://laurens-potfolio.vercel.app/#website"
+      },
+      "mainEntity": {
+        "@id": "https://laurens-potfolio.vercel.app/#lauren"
+      },
+      "dateModified": "2026-12-05"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://laurens-potfolio.vercel.app/#service",
+      "name": "Lauren Jude, AI automation engineering",
+      "provider": {
+        "@id": "https://laurens-potfolio.vercel.app/#lauren"
+      },
+      "areaServed": "Worldwide",
+      "serviceType": [
+        "Workflow automation",
+        "AI voice agents",
+        "Business dashboards",
+        "Automated invoicing and reminders"
+      ],
+      "url": "https://laurens-potfolio.vercel.app/",
+      "potentialAction": {
+        "@type": "ScheduleAction",
+        "target": "https://calendly.com/laurenjude9/intro-call",
+        "name": "Book a free 30 minute intro call"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://laurens-potfolio.vercel.app/#work",
+      "name": "Selected work by Lauren Jude",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Horizon Interpreters",
+            "description": "Booking, reminder, invoicing and language-based phone routing system for a UK interpreting company covering 47 languages. React, n8n, Airtable, Twilio.",
+            "url": "https://horizoninterpreters.uk",
+            "creator": {
+              "@id": "https://laurens-potfolio.vercel.app/#lauren"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "LedgerEd",
+            "description": "School finance platform with two-person payment verification, audit log, payroll approvals and reports, piloted with a school in Yaoundé, Cameroon. React and Supabase.",
+            "url": "https://ledgered.vercel.app",
+            "creator": {
+              "@id": "https://laurens-potfolio.vercel.app/#lauren"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "OrthoClinic Pro",
+            "description": "Clinic management platform with a staff dashboard, public booking page and five n8n workflows for registration, reminders, payments and treatment follow-up.",
+            "url": "https://the-clinic-black.vercel.app",
+            "creator": {
+              "@id": "https://laurens-potfolio.vercel.app/#lauren"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "LegalFlow AI",
+            "description": "Law firm case management system with six workflows: intake and lawyer assignment, document sorting, deadlines, client updates, billing and a morning briefing.",
+            "url": "https://legal-flow-ai.vercel.app",
+            "creator": {
+              "@id": "https://laurens-potfolio.vercel.app/#lauren"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "AI Voice Concierge",
+            "description": "AI phone agent for restaurants that takes orders, books tables and escalates complaints, with WhatsApp confirmations and kitchen alerts. Vapi, n8n, Airtable.",
+            "url": "https://ember-and-bun-gules.vercel.app",
+            "creator": {
+              "@id": "https://laurens-potfolio.vercel.app/#lauren"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://laurens-potfolio.vercel.app/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Lauren Jude?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lauren Jude is an AI automation engineer based in Lagos, Nigeria, and the founder and technical lead of Automation Prime Africa. He builds complete automation systems for businesses: React dashboards, Supabase databases, n8n workflows and AI voice agents that answer real phone calls. He has sixteen systems in production across healthcare, legal, hospitality, language services and education."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Lauren build for my business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Booking and reminder systems, automatic invoicing and receipts, client portals and staff dashboards, AI phone agents that take orders and reservations, finance tracking with approval workflows, and integrations that move data between the apps a business already uses, such as Airtable, Google Workspace, WhatsApp, Telegram and Twilio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does he work with clients outside Nigeria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. He works remotely with clients anywhere. His live client work includes a UK interpreting company in Cardiff and a school finance pilot in Yaoundé, Cameroon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a project with Lauren start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With a free 30 minute intro call to map where work is getting lost and whether a system would pay for itself. Projects then run with weekly demos of the real system, and the client owns the accounts and data at handover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Lauren open to full-time roles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. He is open to full-time AI automation engineering roles, remote anywhere in the world, or on-site and hybrid in Nigeria. His CV is available as a PDF on this site."
+          }
+        }
+      ]
+    }
+  ]
+}
     </script>
 
     <meta name="theme-color" content="#f5f1e8" />
@@ -157,7 +343,7 @@
           <a href="/Lauren_Jude_CV.pdf">Download his CV (PDF)</a>.
         </p>
       </main>
-    </div>
+    </div><!--/root-->
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

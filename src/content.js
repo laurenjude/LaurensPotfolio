@@ -180,3 +180,26 @@ export const NODE_LINES = [
   "Psst. The intro call is 30 minutes and free.",
   "Okay, you can stop poking me now.",
 ];
+
+export const FAQ = [
+  {
+    q: "Who is Lauren Jude?",
+    a: "Lauren Jude is an AI automation engineer based in Lagos, Nigeria, and the founder and technical lead of Automation Prime Africa. He builds complete automation systems for businesses: React dashboards, Supabase databases, n8n workflows and AI voice agents that answer real phone calls. He has sixteen systems in production across healthcare, legal, hospitality, language services and education.",
+  },
+  {
+    q: "What can Lauren build for my business?",
+    a: "Booking and reminder systems, automatic invoicing and receipts, client portals and staff dashboards, AI phone agents that take orders and reservations, finance tracking with approval workflows, and integrations that move data between the apps a business already uses, such as Airtable, Google Workspace, WhatsApp, Telegram and Twilio.",
+  },
+  {
+    q: "Does he work with clients outside Nigeria?",
+    a: "Yes. He works remotely with clients anywhere. His live client work includes a UK interpreting company in Cardiff and a school finance pilot in Yaoundé, Cameroon.",
+  },
+  {
+    q: "How does a project with Lauren start?",
+    a: "With a free 30 minute intro call to map where work is getting lost and whether a system would pay for itself. Projects then run with weekly demos of the real system, and the client owns the accounts and data at handover.",
+  },
+  {
+    q: "Is Lauren open to full-time roles?",
+    a: "Yes. He is open to full-time AI automation engineering roles, remote anywhere in the world, or on-site and hybrid in Nigeria. His CV is available as a PDF on this site.",
+  },
+];
